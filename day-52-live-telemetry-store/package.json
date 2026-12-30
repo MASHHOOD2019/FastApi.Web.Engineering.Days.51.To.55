@@ -1,0 +1,1 @@
+{"name":"day-52-live-telemetry-store","peerDependencies":{"react":"^18.0.0"},"private":true,"scripts":{"test":"node --test"},"type":"module"}
